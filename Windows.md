@@ -1,0 +1,54 @@
+> (1) **Get** 3 docker images on the **command prompt(cmd)**.
+```
+docker pull 24091997/fplas-backend-2024:v1
+docker pull 24091997/fplas-nginx-2024:v1
+docker pull 24091997/fplas-frontend-2024:v1
+```
+
+> (2) **Change** the Desktop directory on the **command prompt(cmd)**.
+
+```
+cd Desktop
+```
+
+> (3) If have no **Git** in your PC, **Download** the project from 
+[here](https://github.com/user-attachments/files/18135781/fplas-2024.zip) , **Move** the project to Desktop and **Unzip** them.
+
+   Or
+
+> If have **Git** in your PC, **Clone** the project from Github on the **command prompt(cmd)**. Then, the project directory named **fplas-2024** on the PC's Desktop. 
+```
+git clone https://github.com/lynnhtetaung/fplas-2024.git
+```
+
+> (4) **Open** the **docker-compose.yml** file in the "fplas-2024" project and **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
+```
+/home/lynnhtetaung/Desktop/results:/app/addon/output
+
+to
+
+C:\\Users\\User\\Desktop\\results:/app/addon/output (or) /C:/Users/User/Desktop/results:/app/addon/output 
+```
+> [!CAUTION]
+> / or \ \ is depends on your PC setup. Thus, try one of them until you see the **results** directory on PC's Desktop.
+<img width="800" alt="Screenshot 2024-12-14 at 16 35 54" src="https://github.com/user-attachments/assets/8f505b51-47ea-40e3-a3ad-7f957027d534" />
+
+> (5) **Run** the command on the **command prompt(cmd)** to start the Docker containers after modifying.
+```
+cd fplas-2024
+```
+
+```
+docker compose up
+```
+
+> (6) **Open** Chrome browser and navigate to **http://localhost:4000/**
+
+ <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page1.png" alt="flutter" width="800" />
+
+<!-- <a href="#flutter-programmaing-assistant-system-with-docker" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
+<hr style="border-top: 2px solid #333;"> -->
+
+<a href="https://github.com/lynnhtetaung/fplas-2024/blob/main/README.md#4-about-exercises" style="font-size: 0.1px; color: #FF0000;"> Go to Step 4 </a>
+<hr style="border-top: 2px solid #333;">
+
