@@ -34,7 +34,7 @@ to
 > (5) **Run** the command on the **terminal** to start the Docker containers after modifying.
 
 ```
-cd fplas-2024
+cd fplas-2025
 ```
 
 ```
