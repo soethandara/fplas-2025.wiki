@@ -1,8 +1,8 @@
 > (1) **Get** 3 docker images on the **terminal**.
 ```
-docker pull 24091997/fplas-backend-2024:v1
-docker pull 24091997/fplas-nginx-2024:v1
-docker pull 24091997/fplas-frontend-2024:v1
+docker pull soethandara/fplas-backend-2025:v2
+docker pull soethandara/fplas-nginx-2025:v2
+docker pull soethandara/fplas-frontend-2025:v2
 ```
 
 > (2) **Change** the Desktop directory on the **terminal**.
@@ -17,10 +17,10 @@ cd Desktop
 
 > If have **Git** in your PC, **Clone** the project from Github on the **terminal**. Then, the project directory named **fplas-2024** on the PC's Desktop. 
 ```
-git clone https://github.com/lynnhtetaung/fplas-2024.git
+git clone https://github.com/soethandara/fplas-2025.git
 ```
 
-> (4) **Open** the **docker-compose.yml** file in the "fplas-2024" project and **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
+> (4) **Open** the **docker-compose.yml** file in the "fplas-2025" project and **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
 ```
 /home/lynnhtetaung/Desktop/results:/app/addon/output
 
@@ -48,6 +48,6 @@ docker compose up
 <!-- <a href="#flutter-programmaing-assistant-system-with-docker" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
 <hr style="border-top: 2px solid #333;"> -->
 
-<a href="https://github.com/soethandara/fplas-2025/blob/main/README.md#4-about-exercises" style="font-size: 0.1px; color: #FF0000;"> Go to Step 4 </a>
+<a href="https://github.com/soethandara/fplas-2025?tab=readme-ov-file#4-about-exercises" style="font-size: 0.1px; color: #FF0000;"> Go to Step 4 </a>
 <hr style="border-top: 2px solid #333;">
 
