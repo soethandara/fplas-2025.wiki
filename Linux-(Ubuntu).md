@@ -15,7 +15,7 @@ cd Desktop
 
    Or
 
-> If have **Git** in your PC, **Clone** the project from Github on the **terminal**. Then, the project directory named **fplas-2024** on the PC's Desktop. 
+> If have **Git** in your PC, **Clone** the project from Github on the **terminal**. Then, the project directory named **fplas-2025** on the PC's Desktop. 
 ```
 git clone https://github.com/soethandara/fplas-2025.git
 ```
