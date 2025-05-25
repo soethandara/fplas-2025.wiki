@@ -1,8 +1,8 @@
 > (1) **Get** 3 docker images on the **command prompt(cmd)**.
 ```
-docker pull 24091997/fplas-backend-2024:v1
-docker pull 24091997/fplas-nginx-2024:v1
-docker pull 24091997/fplas-frontend-2024:v1
+docker pull soethandara/fplas-backend-2025:v2
+docker pull soethandara/fplas-nginx-2025:v2
+docker pull soethandara/fplas-frontend-2025:v2
 ```
 
 > (2) **Change** the Desktop directory on the **command prompt(cmd)**.
@@ -18,10 +18,10 @@ cd Desktop
 
 > If have **Git** in your PC, **Clone** the project from Github on the **command prompt(cmd)**. Then, the project directory named **fplas-2024** on the PC's Desktop. 
 ```
-git clone https://github.com/lynnhtetaung/fplas-2024.git
+git clone https://github.com/soethandara/fplas-2025.git
 ```
 
-> (4) **Open** the **docker-compose.yml** file in the "fplas-2024" project and **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
+> (4) **Open** the **docker-compose.yml** file in the "fplas-2025" project and **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
 ```
 /home/lynnhtetaung/Desktop/results:/app/addon/output
 
@@ -35,7 +35,7 @@ C:\\Users\\User\\Desktop\\results:/app/addon/output (or) /C:/Users/User/Desktop/
 
 > (5) **Run** the command on the **command prompt(cmd)** to start the Docker containers after modifying.
 ```
-cd fplas-2024
+cd fplas-2025
 ```
 
 ```
