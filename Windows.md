@@ -25,13 +25,21 @@ git clone https://github.com/soethandara/fplas-2025.git
 ```
 -->
 
-> (4) **Move** the project to Desktop and **Unzip** them. **Open** the **docker-compose.yml** file in the "fplas-2025" project and **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
+> (4) **Move** the project to Desktop and **Unzip** them. 
+
+> (5) **Open** the **docker-compose.yml** file in the "fplas-2025" project.
+
+> (6) **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
 ```
-/home/lynnhtetaung/Desktop/results:/app/addon/output
+C:\\Users\\User\\Desktop\\results:/app/addon/output 
 
 to
 
-C:\\Users\\User\\Desktop\\results:/app/addon/output (or) /C:/Users/User/Desktop/results:/app/addon/output 
+C:\\Users\\Soe\\Desktop\\results:/app/addon/output (if your PC username is Soe)
+```
+or 
+```
+/C:/Users/Soe/Desktop/results:/app/addon/output (if your PC username is Soe)
 ```
 > [!CAUTION]
 > / or \ \ is depends on your PC setup. Thus, try one of them until you see the **results** directory on PC's Desktop.
