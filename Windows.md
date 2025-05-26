@@ -35,11 +35,11 @@ C:\\Users\\User\\Desktop\\results:/app/addon/output
 
 to
 
-C:\\Users\\Soe\\Desktop\\results:/app/addon/output (if your PC username is Soe)
+C:\\Users\\Soe\\Desktop\\results:/app/addon/output (when PC username is Soe)
 ```
 or 
 ```
-/C:/Users/Soe/Desktop/results:/app/addon/output (if your PC username is Soe)
+/C:/Users/Soe/Desktop/results:/app/addon/output (when PC username is Soe)
 ```
 > [!CAUTION]
 > / or \ \ is depends on your PC setup. Thus, try one of them until you see the **results** directory on PC's Desktop.
