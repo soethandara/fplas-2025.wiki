@@ -12,7 +12,7 @@ cd Desktop
 ```
 
 > (3) **Download** the project from 
-[here](https://github.com/user-attachments/files/20439303/fplas-2025.zip). 
+[here](https://github.com/user-attachments/files/20439405/fplas-2025.zip). 
 <!-- 
 > (3) If have no **Git** in your PC, **Download** the project from 
 [here](https://github.com/user-attachments/files/18135781/fplas-2024.zip) , **Move** the project to Desktop and **Unzip** them.
@@ -31,14 +31,14 @@ git clone https://github.com/soethandara/fplas-2025.git
 
 > (6) **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
 ```
-/home/lynnhtetaung/Desktop/results:/app/addon/output
+/home/user/Desktop/results:/app/addon/output
 
 to
 
 /home/Soe/Desktop/results:/app/addon/output (when PC username is Soe)
 ```
 
-<img width="800" alt="Screenshot 2024-12-14 at 19 17 07" src="https://github.com/user-attachments/assets/152ea6b3-df94-4f21-9ff8-bf16462cc2ff" />
+<img width="910" alt="Image" src="https://github.com/user-attachments/assets/b8d377bc-85a4-489b-b4c7-9fded54ec6d3" />
 
 > (5) **Run** the command on the **terminal** to start the Docker containers after modifying.
 
