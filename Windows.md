@@ -1,8 +1,8 @@
 > (1) **Get** 3 docker images on the **command prompt(cmd)**.
 ```
-docker pull soethandara/fplas-backend-2025:v2
-docker pull soethandara/fplas-nginx-2025:v2
-docker pull soethandara/fplas-frontend-2025:v2
+docker pull soethandara/fplas-backend-2025:v1
+docker pull soethandara/fplas-nginx-2025:v1
+docker pull soethandara/fplas-frontend-2025:v1
 ```
 
 > (2) **Change** the Desktop directory on the **command prompt(cmd)**.
