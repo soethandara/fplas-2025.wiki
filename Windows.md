@@ -10,6 +10,9 @@ docker pull soethandara/fplas-frontend-2025:v1
 ```
 cd Desktop
 ```
+
+> (3) **Download** the project from 
+[here](https://github.com/user-attachments/files/18135781/fplas-2024.zip), , **Move** the project to Desktop and **Unzip** them.
 <!-- 
 > (3) If have no **Git** in your PC, **Download** the project from 
 [here](https://github.com/user-attachments/files/18135781/fplas-2024.zip) , **Move** the project to Desktop and **Unzip** them.
