@@ -12,7 +12,7 @@ cd Desktop
 ```
 
 > (3) **Download** the project from 
-```[here](https://github.com/user-attachments/files/18135781/fplas-2024.zip)```, **Move** the project to Desktop and **Unzip** them.
+[here](https://github.com/user-attachments/files/18135781/fplas-2024.zip). 
 <!-- 
 > (3) If have no **Git** in your PC, **Download** the project from 
 [here](https://github.com/user-attachments/files/18135781/fplas-2024.zip) , **Move** the project to Desktop and **Unzip** them.
@@ -25,7 +25,7 @@ git clone https://github.com/soethandara/fplas-2025.git
 ```
 -->
 
-> (4) **Open** the **docker-compose.yml** file in the "fplas-2025" project and **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
+> (4) **Move** the project to Desktop and **Unzip** them. **Open** the **docker-compose.yml** file in the "fplas-2025" project and **Modify** the following directory to match your PC's Desktop directory. Then, the **results** directory appears on PC's Desktop.
 ```
 /home/lynnhtetaung/Desktop/results:/app/addon/output
 
