@@ -47,7 +47,8 @@ or
 
 <img width="1007" alt="Image" src="https://github.com/user-attachments/assets/c0c08e8d-ae88-47d7-bdd5-c88c42039c26" />
 
-> (5) **Run** the command on the **command prompt(cmd)** to start the Docker containers after modifying.
+
+> (7) **Run** the command on the **command prompt(cmd)** to start the Docker containers after modifying.
 
 ```
 cd fplas-2025
@@ -57,7 +58,7 @@ cd fplas-2025
 docker compose up
 ```
 
-> (6) **Open** Chrome browser and navigate to **http://localhost:4000/**
+> (8) **Open** Chrome browser and navigate to **http://localhost:4000/**
 
  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page1.png" alt="flutter" width="800" />
 
