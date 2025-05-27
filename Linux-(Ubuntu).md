@@ -39,7 +39,7 @@ to
 ```
 <img width="910" alt="Image" src="https://github.com/user-attachments/assets/35f9071c-d2a3-49f0-99b2-237792886a76" />
 
-> (5) **Run** the command on the **terminal** to start the Docker containers after modifying.
+> (7) **Go** to the fplas-2025 Project directory from the **command prompt(cmd)** and **Run** docker compose up.
 
 ```
 cd fplas-2025
