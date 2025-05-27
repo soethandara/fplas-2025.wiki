@@ -48,7 +48,7 @@ or
 <img width="1007" alt="Image" src="https://github.com/user-attachments/assets/c0c08e8d-ae88-47d7-bdd5-c88c42039c26" />
 
 
-> (7) **Run** the command on the **command prompt(cmd)** to start the Docker containers after modifying.
+> (7) **Go** to the fplas-2025 Project directory from the **command prompt(cmd)** and **Run** docker compose up.
 
 ```
 cd fplas-2025
