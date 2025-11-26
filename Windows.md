@@ -46,9 +46,8 @@ or
 
 <img width="1007" alt="Image" src="https://github.com/user-attachments/assets/c0c08e8d-ae88-47d7-bdd5-c88c42039c26" />
 
-
-Then, the **results** directory appears on PC's Desktop.
 ```
+> Then, the **results** directory appears on PC's Desktop.
 
 > (7) **Go** to the fplas-2025 Project directory from the **command prompt(cmd)** and **Run** docker compose up.
 
