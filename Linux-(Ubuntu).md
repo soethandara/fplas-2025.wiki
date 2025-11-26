@@ -39,6 +39,8 @@ to
 ```
 <img width="910" alt="Image" src="https://github.com/user-attachments/assets/35f9071c-d2a3-49f0-99b2-237792886a76" />
 
+> Then, the **results** directory appears on PC's Desktop.
+
 > (7) **Go** to the fplas-2025 Project directory from the **command prompt(cmd)** and **Run** docker compose up.
 
 ```
@@ -49,7 +51,7 @@ cd fplas-2025
 docker compose up
 ```
 
-> (6) **Open** Chrome browser and navigate to **http://localhost:4000/**
+> (8) **Open** Chrome browser and navigate to **http://localhost:4000/**
 
  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page1.png" alt="flutter" width="800" />
 
